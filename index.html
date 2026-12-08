@@ -7,7 +7,7 @@
   <meta name="description" content="Selected works, exhibitions and curriculum vitae of artist Eun Ji Song.">
   <title>Eun Ji Song — Artist</title>
   <style>
-    :root{--paper:#f8f8f6;--ink:#242421;--muted:#85857f;--line:#deded8;--blue:#647c91}
+    :root{--paper:#f8f8f6;--ink:#242421;--muted:#85857f;--line:#deded8}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth;scroll-padding-top:90px}
     body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
@@ -20,7 +20,7 @@
     nav a{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#686862;transition:color .2s}
     nav a:hover,nav a.active{color:var(--ink)}
     .intro{padding:92px 0 66px;display:flex;align-items:flex-end;justify-content:space-between;gap:30px}
-    .eyebrow,.section-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+    .eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
     h1{font-size:clamp(42px,7vw,82px);font-weight:400;letter-spacing:-.065em;line-height:.98;margin:22px 0 0}
     .intro-note{max-width:245px;font-size:12px;line-height:1.8;color:#77776f;margin:0 0 5px}
     section{padding:54px 0 100px;border-top:1px solid var(--line)}
@@ -36,26 +36,33 @@
     .work-meta{display:flex;justify-content:space-between;gap:15px;padding-top:13px;font-size:11px;color:#77776f}
     .work-meta strong{font-weight:400;color:#393934}
     .exhibitions-list{border-top:1px solid var(--line)}
-    .exhibition-row{display:grid;grid-template-columns:100px 1fr auto;gap:25px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+    .exhibition-row{display:grid;grid-template-columns:70px 1fr auto;gap:22px;padding:19px 0;border-bottom:1px solid var(--line);align-items:baseline}
     .year{font-size:12px;color:var(--muted)}
-    .exhibition-title{font-size:14px;letter-spacing:.01em}
+    .exhibition-title{font-size:13px;line-height:1.7;letter-spacing:.01em}
     .exhibition-type{font-size:10px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
-    .cv-grid{display:grid;grid-template-columns:1fr 2fr;gap:60px}
-    .cv-name{font-size:clamp(25px,4vw,42px);font-weight:400;letter-spacing:-.04em;margin:0 0 12px}
-    .cv-caption{font-size:11px;color:var(--muted);line-height:1.8}
+    .cv-grid{display:grid;grid-template-columns:1fr 2.2fr;gap:60px}
+    .cv-name{font-size:clamp(25px,4vw,42px);font-weight:400;letter-spacing:-.04em;margin:0 0 10px}
+    .cv-caption{font-size:12px;color:var(--muted);line-height:1.9}
+    .cv-caption a{border-bottom:1px solid var(--line);padding-bottom:2px}
     .cv-block{margin-bottom:42px}
     .cv-block h3{font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;margin:0 0 18px;color:var(--muted)}
-    .cv-block p{font-size:13px;line-height:1.9;margin:0;color:#55554f}
-    .contact-link{display:inline-block;margin-top:8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+    .cv-entry{display:grid;grid-template-columns:48px 1fr;gap:18px;padding:0 0 13px;margin:0 0 13px;border-bottom:1px solid rgba(222,222,216,.7)}
+    .cv-entry:last-child{border-bottom:0;margin-bottom:0}
+    .cv-entry .date{font-size:11px;color:var(--muted);padding-top:2px}
+    .cv-entry p{font-size:12px;line-height:1.75;margin:0;color:#4f4f49}
+    .cv-entry em{font-style:normal;color:#77776f}
+    .contact-line{font-size:12px;line-height:2.1;color:#55554f}
+    .contact-line a{border-bottom:1px solid var(--line);padding-bottom:2px}
     footer{border-top:1px solid var(--line);padding:25px 0 32px;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.08em;color:var(--muted)}
     @media(max-width:700px){
-      .wrap{width:calc(100% - 40px)}.header-inner{height:70px;align-items:center}.brand{font-size:14px}
+      .wrap{width:calc(100% - 40px)}.header-inner{height:70px}.brand{font-size:14px}
       nav{gap:15px}nav a{font-size:9px;letter-spacing:.1em}
       .intro{padding:68px 0 48px;display:block}.intro-note{margin-top:25px;max-width:320px}
       section{padding:42px 0 72px}.works-grid{gap:34px 12px}
       .work-meta{font-size:10px;display:block;line-height:1.7}.work-meta span{display:block}
-      .exhibition-row{grid-template-columns:52px 1fr;gap:12px;padding:18px 0}.exhibition-type{grid-column:2}
+      .exhibition-row{grid-template-columns:45px 1fr;gap:10px;padding:16px 0}.exhibition-type{grid-column:2}
       .cv-grid{grid-template-columns:1fr;gap:38px}.cv-block{margin-bottom:34px}
+      .cv-entry{grid-template-columns:42px 1fr;gap:12px}
     }
     @media(max-width:380px){nav{gap:10px}nav a{font-size:8px}.brand{letter-spacing:.13em}}
   </style>
@@ -93,21 +100,65 @@
     <section id="exhibitions">
       <div class="section-head"><h2>Exhibitions</h2><span class="section-sub">Selected Exhibitions</span></div>
       <div class="exhibitions-list">
-        <div class="exhibition-row"><span class="year">—</span><span class="exhibition-title">Exhibition information to be added</span><span class="exhibition-type">Exhibition</span></div>
-        <div class="exhibition-row"><span class="year">—</span><span class="exhibition-title">Exhibition information to be added</span><span class="exhibition-type">Exhibition</span></div>
-        <div class="exhibition-row"><span class="year">—</span><span class="exhibition-title">Exhibition information to be added</span><span class="exhibition-type">Exhibition</span></div>
+        <div class="exhibition-row"><span class="year">2026</span><span class="exhibition-title">‘저마다의 자리에서 우리는’ Invited Solo Exhibition · 카페먹, Ulsan</span><span class="exhibition-type">Solo</span></div>
+        <div class="exhibition-row"><span class="year">2026</span><span class="exhibition-title">‘서로의 온기가 되어’ 울주아트 지역작가 초대전 · 울주문화예술회관, Ulsan</span><span class="exhibition-type">Invited</span></div>
+        <div class="exhibition-row"><span class="year">2025</span><span class="exhibition-title">In the Gap, a Breath (틈, 그리고 숨) · 아트제이카페, Ulsan</span><span class="exhibition-type">Invited</span></div>
+        <div class="exhibition-row"><span class="year">2025</span><span class="exhibition-title">Secret Gardan (비밀의 화원) · 슬도아트, Ulsan</span><span class="exhibition-type">Invited</span></div>
+        <div class="exhibition-row"><span class="year">2024</span><span class="exhibition-title">‘모두에게 따듯한 봄이 오길’ · 문화공장 방어진, Ulsan</span><span class="exhibition-type">Selected</span></div>
+        <div class="exhibition-row"><span class="year">2024</span><span class="exhibition-title">OPEN GALLERY · 리원카페, Ulsan</span><span class="exhibition-type">Invited</span></div>
+        <div class="exhibition-row"><span class="year">2022</span><span class="exhibition-title">Thanks, nature · 해든카페, Busan</span><span class="exhibition-type">Invited</span></div>
+        <div class="exhibition-row"><span class="year">2021</span><span class="exhibition-title">Thanks, nature · 울주문화예술회관, Ulsan</span><span class="exhibition-type">Invited</span></div>
       </div>
     </section>
 
     <section id="cv">
       <div class="section-head"><h2>CV</h2><span class="section-sub">Curriculum Vitae</span></div>
       <div class="cv-grid">
-        <div><h3 class="cv-name">Eun Ji Song</h3><div class="cv-caption">Artist</div></div>
         <div>
-          <div class="cv-block"><h3>Profile</h3><p>Artist profile to be added.</p></div>
-          <div class="cv-block"><h3>Education</h3><p>Education details to be added.</p></div>
-          <div class="cv-block"><h3>Selected Exhibitions</h3><p>Exhibition history to be added.</p></div>
-          <div class="cv-block"><h3>Contact</h3><p>Contact information to be added.</p></div>
+          <h3 class="cv-name">Eun Ji Song</h3>
+          <div class="cv-caption">송은지 · Song Eunji<br>Born 1994</div>
+          <div class="cv-caption" style="margin-top:24px">Email<br><a href="mailto:mysej8703@naver.com">mysej8703@naver.com</a></div>
+          <div class="cv-caption" style="margin-top:16px">Instagram<br><a href="https://www.instagram.com/a_ej_s2/" target="_blank" rel="noopener noreferrer">@a_ej_s2 ↗</a></div>
+        </div>
+        <div>
+          <div class="cv-block">
+            <h3>Education</h3>
+            <div class="cv-entry"><span class="date">—</span><p>Painting, Daegu Catholic University</p></div>
+          </div>
+          <div class="cv-block">
+            <h3>Solo &amp; Invited Exhibitions</h3>
+            <div class="cv-entry"><span class="date">2026</span><p>‘저마다의 자리에서 우리는’ — Invited Solo Exhibition, 카페먹, Ulsan</p></div>
+            <div class="cv-entry"><span class="date">2026</span><p>‘서로의 온기가 되어’ — 울주아트 지역작가 초대전, 울주문화예술회관, Ulsan</p></div>
+            <div class="cv-entry"><span class="date">2025</span><p><em>In the Gap, a Breath</em> (틈, 그리고 숨) — Invited Exhibition, 아트제이카페, Ulsan</p></div>
+            <div class="cv-entry"><span class="date">2025</span><p><em>Secret Gardan</em> (비밀의 화원) — Invited Exhibition, 슬도아트, Ulsan</p></div>
+            <div class="cv-entry"><span class="date">2024</span><p>‘모두에게 따듯한 봄이 오길’ — Selected Exhibition, 문화공장 방어진, Ulsan</p></div>
+            <div class="cv-entry"><span class="date">2024</span><p><em>OPEN GALLERY</em> — Invited Solo Exhibition, 리원카페, Ulsan</p></div>
+            <div class="cv-entry"><span class="date">2022</span><p><em>Thanks, nature</em> — Invited Solo Exhibition, 해든카페, Busan</p></div>
+            <div class="cv-entry"><span class="date">2021</span><p><em>Thanks, nature</em> — 울주아트 지역작가 초대전, 울주문화예술회관, Ulsan</p></div>
+          </div>
+          <div class="cv-block">
+            <h3>Art Fairs</h3>
+            <div class="cv-entry"><span class="date">2025</span><p>Daejeon K Art Fair — DDC Convention Center, Daejeon</p></div>
+            <div class="cv-entry"><span class="date">2025</span><p>Ulsan International Art Fair — UECO, Ulsan</p></div>
+            <div class="cv-entry"><span class="date">2025</span><p>Busan Annual Market of Art (BAMA) — BEXCO, Busan</p></div>
+            <div class="cv-entry"><span class="date">2024</span><p>Art Gwangju 24 — Kimdaejung Convention Center, Gwangju</p></div>
+            <div class="cv-entry"><span class="date">2024</span><p>Gyeongju Art Fair — HICO, Gyeongju</p></div>
+            <div class="cv-entry"><span class="date">2024</span><p>Ulsan International Art Fair — UECO, Ulsan</p></div>
+            <div class="cv-entry"><span class="date">2021</span><p>Seoul Art Show — COEX, Seoul</p></div>
+            <div class="cv-entry"><span class="date">2020</span><p>Autumn Art Market — Seoul Arts Center, Seoul</p></div>
+            <div class="cv-entry"><span class="date">2020</span><p>Daegu Art Fair — EXCO, Daegu</p></div>
+            <div class="cv-entry"><span class="date">2019</span><p>‘한뼘 그림 아트페어’ — D’Art Plant Yo Gallery, Seoul</p></div>
+          </div>
+          <div class="cv-block">
+            <h3>Awards</h3>
+            <div class="cv-entry"><span class="date">2018.12</span><p>Grand Prize — 2nd Beautiful Environment Art Contest</p></div>
+            <div class="cv-entry"><span class="date">2018.05</span><p>Selected — 22nd Ulsan Art Exhibition</p></div>
+            <div class="cv-entry"><span class="date">2018.01</span><p>Grand Prize — 32nd Shinjo Art Exhibition</p></div>
+            <div class="cv-entry"><span class="date">2017.09</span><p>Special Selection — 4th National University Art Competition</p></div>
+            <div class="cv-entry"><span class="date">2017.06</span><p>Grand Prize — 1st Beautiful Environment Art Contest</p></div>
+            <div class="cv-entry"><span class="date">2017.01</span><p>Selected — 31st Shinjo Art Exhibition</p></div>
+            <div class="cv-entry"><span class="date">2015.08</span><p>Selected — 2nd National University Art Competition</p></div>
+          </div>
         </div>
       </div>
     </section>
